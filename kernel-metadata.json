@@ -1,0 +1,15 @@
+{
+  "id": "willsun092335174/opencode-cpu-demo",
+  "title": "opencode-cpu-demo",
+  "code_file": "opencode-cpu.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "enable_tpu": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

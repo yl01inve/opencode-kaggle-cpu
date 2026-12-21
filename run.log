@@ -1,0 +1,149 @@
+[{"stream_name":"stderr","time":8.949620752,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.949731522,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.236036426,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.236081497,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.23608578,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.236088855,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.163992635,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.164039069,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.164045442,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.164049609,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.645336909,"data":"=== CPU ===\n"}
+,{"stream_name":"stdout","time":12.645368571,"data":"CPU(s):                                  4\n"}
+,{"stream_name":"stdout","time":12.645372322,"data":"Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz\n"}
+,{"stream_name":"stdout","time":12.645375167,"data":"Thread(s) per core:                      2\n"}
+,{"stream_name":"stdout","time":12.645377774,"data":"Core(s) per socket:                      2\n"}
+,{"stream_name":"stdout","time":12.64538041,"data":"Socket(s):                               1\n"}
+,{"stream_name":"stdout","time":12.64538296,"data":"\n"}
+,{"stream_name":"stdout","time":12.645385312,"data":"logical cores (python): 4\n"}
+,{"stream_name":"stdout","time":12.645387715,"data":"\n"}
+,{"stream_name":"stdout","time":12.645390248,"data":"=== RAM ===\n"}
+,{"stream_name":"stdout","time":12.645397251,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":12.645399869,"data":"Mem:            31Gi       1.1Gi        26Gi       1.2Mi       4.7Gi        30Gi\n"}
+,{"stream_name":"stdout","time":12.645402369,"data":"Swap:             0B          0B          0B\n"}
+,{"stream_name":"stdout","time":12.645404978,"data":"\n"}
+,{"stream_name":"stdout","time":12.645407413000001,"data":"\n"}
+,{"stream_name":"stdout","time":12.645409888,"data":"=== DISK ===\n"}
+,{"stream_name":"stdout","time":12.645412673,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":12.64541533,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":12.645417909,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":12.645420475,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":12.645422819,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":12.645425636,"data":"\n"}
+,{"stream_name":"stdout","time":12.64542793,"data":"\n"}
+,{"stream_name":"stdout","time":12.645444718,"data":"=== Python ===\n"}
+,{"stream_name":"stdout","time":12.645448594,"data":"python: 3.13.18 | Linux-6.18.55+-x86_64-with-glibc2.39\n"}
+,{"stream_name":"stdout","time":12.645452393,"data":"executable: /usr/bin/python3\n"}
+,{"stream_name":"stdout","time":12.645456465,"data":"\n"}
+,{"stream_name":"stdout","time":12.64545983,"data":"=== Tooling ===\n"}
+,{"stream_name":"stdout","time":12.645463477,"data":"  curl   -\u003e /usr/bin/curl\n"}
+,{"stream_name":"stdout","time":12.645467541,"data":"  wget   -\u003e /usr/bin/wget\n"}
+,{"stream_name":"stdout","time":12.645470769,"data":"  git    -\u003e /usr/bin/git\n"}
+,{"stream_name":"stdout","time":12.645474267,"data":"  node   -\u003e /tools/node/bin/node\n"}
+,{"stream_name":"stdout","time":12.645478267,"data":"  npm    -\u003e /tools/node/bin/npm\n"}
+,{"stream_name":"stdout","time":12.645482241,"data":"  bun    -\u003e None\n"}
+,{"stream_name":"stdout","time":12.645486205,"data":"  unzip  -\u003e /usr/bin/unzip\n"}
+,{"stream_name":"stdout","time":12.769814867000001,"data":"\u003e\u003e\u003e Attempt 1: official curl installer\n"}
+,{"stream_name":"stdout","time":12.76984759,"data":"$ curl -fsSL https://opencode.ai/install | bash\n"}
+,{"stream_name":"stdout","time":17.173767027,"data":"\u001b[0m\n"}
+,{"stream_name":"stdout","time":17.173810889,"data":"\u001b[0;2mInstalling \u001b[0mopencode \u001b[0;2mversion: \u001b[0m2.6.6\u001b[0m\n"}
+,{"stream_name":"stdout","time":17.173817624,"data":"\n"}
+,{"stream_name":"stdout","time":17.173821698,"data":"\u001b[0;2m                    \u001b[0m             ▄     \n"}
+,{"stream_name":"stdout","time":17.173826809,"data":"\u001b[0;2m█▀▀█ █▀▀█ █▀▀█ █▀▀▄ \u001b[0m█▀▀▀ █▀▀█ █▀▀█ █▀▀█\n"}
+,{"stream_name":"stdout","time":17.173831522,"data":"\u001b[0;2m█░░█ █░░█ █▀▀▀ █░░█ \u001b[0m█░░░ █░░█ █░░█ █▀▀▀\n"}
+,{"stream_name":"stdout","time":17.173844469,"data":"\u001b[0;2m▀▀▀▀ █▀▀▀ ▀▀▀▀ ▀  ▀ \u001b[0m▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀\n"}
+,{"stream_name":"stdout","time":17.17384905,"data":"\n"}
+,{"stream_name":"stdout","time":17.173852691,"data":"\n"}
+,{"stream_name":"stdout","time":17.173856654,"data":"\u001b[0;2mOpenCode includes free models, to start:\u001b[0m\n"}
+,{"stream_name":"stdout","time":17.173860937,"data":"\n"}
+,{"stream_name":"stdout","time":17.173864433,"data":"cd \u003cproject\u003e  \u001b[0;2m# Open directory\u001b[0m\n"}
+,{"stream_name":"stdout","time":17.173868268,"data":"opencode      \u001b[0;2m# Run command\u001b[0m\n"}
+,{"stream_name":"stdout","time":17.173871677,"data":"\n"}
+,{"stream_name":"stdout","time":17.173875174,"data":"\u001b[0;2mFor more information visit \u001b[0mhttps://opencode.ai/docs\n"}
+,{"stream_name":"stdout","time":17.173879187,"data":"\n"}
+,{"stream_name":"stdout","time":17.173909943,"data":"\n"}
+,{"stream_name":"stdout","time":17.173917904,"data":"\n"}
+,{"stream_name":"stdout","time":17.17392146,"data":"[stderr]\n"}
+,{"stream_name":"stdout","time":17.173925772,"data":"\n"}
+,{"stream_name":"stdout","time":17.173929388,"data":"                                                                           0.0%\n"}
+,{"stream_name":"stdout","time":17.173933104,"data":"########                                                                  11.4%\n"}
+,{"stream_name":"stdout","time":17.173937028,"data":"############################                                              39.7%\n"}
+,{"stream_name":"stdout","time":17.173940723,"data":"##############################################                            65.1%\n"}
+,{"stream_name":"stdout","time":17.173959416,"data":"#################################################################         90.5%\n"}
+,{"stream_name":"stdout","time":17.173963191,"data":"######################################################################## 100.0%\n"}
+,{"stream_name":"stdout","time":17.173966673,"data":"\n"}
+,{"stream_name":"stdout","time":17.173969941,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":17.17397338,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":17.173976929,"data":"\u003e\u003e\u003e resolved opencode path: /root/.opencode/bin/opencode\n"}
+,{"stream_name":"stdout","time":17.173980472,"data":"$ opencode --version\n"}
+,{"stream_name":"stdout","time":17.173983929,"data":"opencode v2.6.6\n"}
+,{"stream_name":"stdout","time":17.173987715,"data":"\n"}
+,{"stream_name":"stdout","time":17.173990954,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":17.173994435,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":17.205419831,"data":"opencode binary: /root/.opencode/bin/opencode\n"}
+,{"stream_name":"stdout","time":17.205456873,"data":"\n"}
+,{"stream_name":"stdout","time":17.205462046,"data":"=== opencode --version ===\n"}
+,{"stream_name":"stdout","time":17.38955146,"data":"opencode v2.6.6\n"}
+,{"stream_name":"stdout","time":17.389592574,"data":"\n"}
+,{"stream_name":"stdout","time":17.389598142,"data":"=== opencode --help (first 60 lines) ===\n"}
+,{"stream_name":"stdout","time":17.563123239,"data":"DESCRIPTION\n"}
+,{"stream_name":"stdout","time":17.563159512,"data":"  OpenCode command line interface\n"}
+,{"stream_name":"stdout","time":17.563165457,"data":"\n"}
+,{"stream_name":"stdout","time":17.563169356,"data":"USAGE\n"}
+,{"stream_name":"stdout","time":17.563173587,"data":"  opencode \u003csubcommand\u003e [flags] [\u003cdirectory\u003e]\n"}
+,{"stream_name":"stdout","time":17.563177809,"data":"\n"}
+,{"stream_name":"stdout","time":17.563181522,"data":"ARGUMENTS\n"}
+,{"stream_name":"stdout","time":17.563185152,"data":"  directory string    Directory to start OpenCode in (optional)\n"}
+,{"stream_name":"stdout","time":17.563188897,"data":"\n"}
+,{"stream_name":"stdout","time":17.563192157,"data":"FLAGS\n"}
+,{"stream_name":"stdout","time":17.563195548,"data":"  --standalone            Run with a private server instead of the background service\n"}
+,{"stream_name":"stdout","time":17.563199792,"data":"  --server string         Connect to a server URL instead of the background service\n"}
+,{"stream_name":"stdout","time":17.563203801,"data":"  --auto                  Auto-approve permissions that are not explicitly denied\n"}
+,{"stream_name":"stdout","time":17.563207839,"data":"  --continue, -c          Continue the last session\n"}
+,{"stream_name":"stdout","time":17.563211921,"data":"  --session, -s string    Session ID to continue, or to create if it does not exist\n"}
+,{"stream_name":"stdout","time":17.563215741,"data":"  --prompt, -p string     Prompt to use\n"}
+,{"stream_name":"stdout","time":17.563219432,"data":"\n"}
+,{"stream_name":"stdout","time":17.563222799000002,"data":"GLOBAL FLAGS\n"}
+,{"stream_name":"stdout","time":17.563226525,"data":"  --help, -h                                                          Show help information\n"}
+,{"stream_name":"stdout","time":17.563230312,"data":"  --version, -v                                                       Show version information\n"}
+,{"stream_name":"stdout","time":17.563234309,"data":"  --wizard                                                            Start wizard mode for a command\n"}
+,{"stream_name":"stdout","time":17.563255341,"data":"  --completions \u003cbash|zsh|fish|powershell|sh|pwsh\u003e                    Print shell completion script (choices: bash, zsh, fish, powershell, sh, pwsh)\n"}
+,{"stream_name":"stdout","time":17.563260497,"data":"  --log-level \u003call|trace|debug|info|warn|warning|error|fatal|none\u003e    Sets the minimum log level (choices: all, trace, debug, info, warn, warning, error, fatal, none)\n"}
+,{"stream_name":"stdout","time":17.563264889,"data":"  --print-logs                                                        Print logs to stderr (server logs require --standalone)\n"}
+,{"stream_name":"stdout","time":17.563268942,"data":"\n"}
+,{"stream_name":"stdout","time":17.56327236,"data":"SUBCOMMANDS\n"}
+,{"stream_name":"stdout","time":17.56327605,"data":"  upgrade, update    Upgrade OpenCode to the latest or a specific version\n"}
+,{"stream_name":"stdout","time":17.563279669,"data":"  uninstall          Uninstall OpenCode, keeping session data, configuration, and state\n"}
+,{"stream_name":"stdout","time":17.56328335,"data":"  acp                Start an Agent Client Protocol server\n"}
+,{"stream_name":"stdout","time":17.563287276,"data":"  api                Make a request to the running server\n"}
+,{"stream_name":"stdout","time":17.563291337,"data":"  debug              Debugging and troubleshooting tools\n"}
+,{"stream_name":"stdout","time":17.563295208,"data":"  auth               manage integrations and credentials\n"}
+,{"stream_name":"stdout","time":17.563299312,"data":"  mcp                Manage MCP (Model Context Protocol) servers\n"}
+,{"stream_name":"stdout","time":17.563302943,"data":"  plugin             Manage plugins\n"}
+,{"stream_name":"stdout","time":17.563306384,"data":"  models             List all available models\n"}
+,{"stream_name":"stdout","time":17.563310052,"data":"  stats              Show shareable usage statistics\n"}
+,{"stream_name":"stdout","time":17.563313832,"data":"  mini               Start the minimal interactive interface\n"}
+,{"stream_name":"stdout","time":17.563319231,"data":"  run                Run OpenCode with a message\n"}
+,{"stream_name":"stdout","time":17.563323152,"data":"  session            Manage sessions\n"}
+,{"stream_name":"stdout","time":17.563326681,"data":"  service            Manage the background server\n"}
+,{"stream_name":"stdout","time":17.563330207,"data":"  reload             Reload configuration\n"}
+,{"stream_name":"stdout","time":17.563333921,"data":"  machine            Manage remote machines\n"}
+,{"stream_name":"stdout","time":17.56334525,"data":"  pair               Print one-time links to connect a browser or app\n"}
+,{"stream_name":"stdout","time":17.563349102,"data":"  serve              Start the v2 API and web server\n"}
+,{"stream_name":"stdout","time":17.56335295,"data":"\n"}
+,{"stream_name":"stdout","time":17.563356165,"data":"=== smoke test: opencode run 'say hello' ===\n"}
+,{"stream_name":"stdout","time":24.630616998,"data":"\u001b[0m\n"}
+,{"stream_name":"stdout","time":24.630659484,"data":"\u003e build · big-pickle\n"}
+,{"stream_name":"stdout","time":24.630665246,"data":"Hello! How can I help you today?\n"}
+,{"stream_name":"stdout","time":24.630669297,"data":"\n"}
+,{"stream_name":"stdout","time":24.630672888,"data":"\n"}
+,{"stream_name":"stdout","time":24.630676333,"data":"[exit 0 ]\n"}
+,{"stream_name":"stderr","time":28.318410602,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":28.318450998,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":28.508411489,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":28.508442316,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":29.448514186,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":29.548488135,"data":"[NbConvertApp] Writing 16124 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":33.123251692,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":33.79027444,"data":"[NbConvertApp] Writing 298883 bytes to __results__.html\n"}
+]
